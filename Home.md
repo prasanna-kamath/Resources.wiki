@@ -1,4 +1,4 @@
-# Some great places on internet to learning programming
+# Some great places on internet to learn programming
 * [Faceprep](https://www.faceprep.in/procoder/)
   * Blogs on various programming concepts in various languages
   * Solve problems to help you understand the concept better
